@@ -573,10 +573,6 @@
         {
           "id": "demo",
           "path": "guides/forms/forms/demo.html"
-        },
-        {
-          "id": "negative-demo",
-          "path": "guides/forms/forms/negative-demo.html"
         }
       ]
     },
@@ -596,6 +592,28 @@
         {
           "id": "negative-demo",
           "path": "guides/forms/ime-safe-enter-submit/negative-demo.html"
+        }
+      ]
+    },
+    {
+      "id": "rating",
+      "category": "forms",
+      "title": "Star rating",
+      "description": "Build a rating component that allows users to provide feedback on a scale (e.g., 1 to 5 stars), with support for half ratings.",
+      "features": [
+        "meter",
+        "input-range",
+        "attr",
+        "masks",
+        "nesting",
+        "light-dark",
+        "round-mod-rem",
+        "dir-pseudo"
+      ],
+      "demos": [
+        {
+          "id": "demo",
+          "path": "guides/forms/rating/demo.html"
         }
       ]
     },
@@ -2378,28 +2396,6 @@
       ]
     },
     {
-      "id": "interest-triggered-tooltips",
-      "category": "ui-behaviors",
-      "title": "Show a tooltip when hovering",
-      "description": "Show a tooltip or supplemental information when a user hovers over, focuses on, or long-presses an interactive element, without requiring a click.",
-      "features": [
-        "interest-invokers",
-        "popover",
-        "popover-hint",
-        "anchor-positioning"
-      ],
-      "demos": [
-        {
-          "id": "demo",
-          "path": "guides/ui-behaviors/interest-triggered-tooltips/demo.html"
-        },
-        {
-          "id": "negative-demo",
-          "path": "guides/ui-behaviors/interest-triggered-tooltips/negative-demo.html"
-        }
-      ]
-    },
-    {
       "id": "light-dismiss-a-dialog",
       "category": "ui-behaviors",
       "title": "Light-Dismiss a Dialog",
@@ -2684,7 +2680,8 @@
       "description": "Build a scrollable list of elements (e.g. a carousel of images or a chat conversation thread) that can be displayed with a particular element scrolled into view on the initial render.",
       "features": [
         "scroll-initial-target",
-        "scroll-into-view"
+        "scroll-into-view",
+        "focusgroup"
       ],
       "demos": [
         {
@@ -3192,6 +3189,35 @@
       ]
     },
     {
+      "id": "skeleton",
+      "category": "ui-components",
+      "title": "Skeleton loading pattern",
+      "description": "Build skeleton placeholders from existing semantic content using one loading hook and border-shape, so loading states reserve space and reduce layout shifts.",
+      "features": [
+        "border-shape",
+        "color-mix",
+        "prefers-reduced-motion",
+        "inert",
+        "cap",
+        "function",
+        "lh",
+        "line-clamp",
+        "user-select",
+        "forced-colors",
+        "aspect-ratio",
+        "object-position",
+        "has",
+        "where",
+        "shape-function"
+      ],
+      "demos": [
+        {
+          "id": "demo",
+          "path": "guides/ui-components/skeleton/demo.html"
+        }
+      ]
+    },
+    {
       "id": "spinner",
       "category": "ui-components",
       "title": "Loading spinner",
@@ -3273,6 +3299,28 @@
         {
           "id": "demo",
           "path": "guides/ui-components/toolbar/demo.html"
+        }
+      ]
+    },
+    {
+      "id": "tooltip",
+      "category": "ui-components",
+      "title": "Show a tooltip when hovering",
+      "description": "Show a tooltip or supplemental information when a user hovers over, focuses on, or long-presses an interactive element, without requiring a click.",
+      "features": [
+        "interest-invokers",
+        "popover",
+        "popover-hint",
+        "anchor-positioning"
+      ],
+      "demos": [
+        {
+          "id": "demo",
+          "path": "guides/ui-components/tooltip/demo.html"
+        },
+        {
+          "id": "negative-demo",
+          "path": "guides/ui-components/tooltip/negative-demo.html"
         }
       ]
     },
@@ -3392,7 +3440,7 @@
         "text-decoration",
         "text-decoration-skip-ink",
         "text-decoration-skip-ink-all",
-        "tmp-text-decoration-inset",
+        "text-decoration-inset",
         "text-decoration-skip-spaces",
         "background-clip-border-area",
         "border-shape",
@@ -3447,6 +3495,26 @@
         {
           "id": "negative-demo",
           "path": "guides/visual-design/dark-mode/negative-demo.html"
+        }
+      ]
+    },
+    {
+      "id": "element-shape",
+      "category": "visual-design",
+      "title": "Non-rectangular element shapes",
+      "description": "Give elements non-rectangular shapes such as triangles, circles, ellipses, polygons, and more, in a way that follows borders, shadows, and hit-testing.",
+      "features": [
+        "border-shape",
+        "corner-shape",
+        "border-radius",
+        "shapes-polygon-round",
+        "shape-function",
+        "random-function"
+      ],
+      "demos": [
+        {
+          "id": "demo",
+          "path": "guides/visual-design/element-shape/demo.html"
         }
       ]
     },
@@ -3704,6 +3772,7 @@
     "appearance",
     "aria-attribute-reflection",
     "arianotify",
+    "aspect-ratio",
     "async-clipboard",
     "attr",
     "audio",
@@ -3715,12 +3784,15 @@
     "background-clip-border-area",
     "beforeinstallprompt",
     "blocking-render",
+    "border-radius",
     "border-shape",
     "calc-size",
     "canvas-2d",
     "canvas-html",
+    "cap",
     "cascade-layers",
     "clip-path",
+    "color-mix",
     "color-scheme",
     "conic-gradients",
     "connection-allowlists",
@@ -3799,6 +3871,7 @@
     "manifest",
     "masks",
     "meta-text-scale",
+    "meter",
     "modal",
     "move-before",
     "mutationobserver",
@@ -3806,6 +3879,7 @@
     "navigator-install",
     "nesting",
     "not",
+    "object-position",
     "offscreen-canvas",
     "origin",
     "overflow-clip",
@@ -3827,6 +3901,7 @@
     "prefers-reduced-motion",
     "progress",
     "progress-function",
+    "random-function",
     "reading-flow",
     "referrer-policy",
     "registered-custom-properties",
@@ -3834,6 +3909,7 @@
     "resize",
     "resize-observer",
     "revert-rule",
+    "round-mod-rem",
     "sanitizer",
     "scheduler",
     "scroll-axis-lock",
@@ -3852,6 +3928,8 @@
     "selection",
     "shadow-dom",
     "shadow-parts",
+    "shape-function",
+    "shapes-polygon-round",
     "sibling-count",
     "slot",
     "soft-navigations",
@@ -3867,6 +3945,7 @@
     "temporal",
     "text-box",
     "text-decoration",
+    "text-decoration-inset",
     "text-decoration-skip-ink",
     "text-decoration-skip-ink-all",
     "text-decoration-skip-spaces",
@@ -3879,7 +3958,6 @@
     "tmp-customizable-select-listbox",
     "tmp-email-verification",
     "tmp-long-animation-frames-style-layout",
-    "tmp-text-decoration-inset",
     "tmp-webcrypto-modern-algos",
     "toggleevent-source",
     "top-level-await",
@@ -3908,6 +3986,7 @@
     "webauthn-signals",
     "webgl-multi-draw",
     "webgl2",
-    "webgpu"
+    "webgpu",
+    "where"
   ]
 }

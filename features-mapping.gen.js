@@ -188,7 +188,12 @@ window.__featuresMapping = {
   "rating": [
     "meter",
     "input-range",
-    "tmp-customizable-select-listbox"
+    "attr",
+    "masks",
+    "nesting",
+    "light-dark",
+    "round-mod-rem",
+    "dir-pseudo"
   ],
   "required-field-feedback": [
     "user-pseudos"
@@ -273,6 +278,9 @@ window.__featuresMapping = {
     "autonomous-custom-elements",
     "shadow-dom",
     "declarative-shadow-dom"
+  ],
+  "binary-base64-hex-conversion": [
+    "uint8array-base64-hex"
   ],
   "calculate-event-differentials": [
     "temporal",
@@ -417,7 +425,8 @@ window.__featuresMapping = {
     "template-for",
     "html-setters",
     "html-streaming-setters",
-    "html-processing-instructions"
+    "html-processing-instructions",
+    "sanitizer"
   ],
   "resolution-optimized-pseudo-elements": [
     "image-set"
@@ -700,12 +709,6 @@ window.__featuresMapping = {
   "interest-triggered-action-previews": [
     "interest-invokers"
   ],
-  "interest-triggered-tooltips": [
-    "interest-invokers",
-    "popover",
-    "popover-hint",
-    "anchor-positioning"
-  ],
   "light-dismiss-a-dialog": [
     "dialog-closedby"
   ],
@@ -785,7 +788,8 @@ window.__featuresMapping = {
   ],
   "scroll-target-on-load": [
     "scroll-initial-target",
-    "scroll-into-view"
+    "scroll-into-view",
+    "focusgroup"
   ],
   "scrollytelling": [
     "scroll-driven-animations"
@@ -987,11 +991,21 @@ window.__featuresMapping = {
     "scroll-target-group"
   ],
   "skeleton": [
-    "masks",
-    "text-decoration",
-    "gradients",
+    "border-shape",
+    "color-mix",
     "prefers-reduced-motion",
-    "registered-custom-properties"
+    "inert",
+    "cap",
+    "function",
+    "lh",
+    "line-clamp",
+    "user-select",
+    "forced-colors",
+    "aspect-ratio",
+    "object-position",
+    "has",
+    "where",
+    "shape-function"
   ],
   "spinner": [
     "prefers-reduced-motion",
@@ -1025,6 +1039,12 @@ window.__featuresMapping = {
     "prefers-reduced-motion",
     "logical-properties",
     "focusgroup"
+  ],
+  "tooltip": [
+    "interest-invokers",
+    "popover",
+    "popover-hint",
+    "anchor-positioning"
   ],
   "content-first-noise-reduction": [
     "popover",
@@ -1118,7 +1138,7 @@ window.__featuresMapping = {
     "text-decoration",
     "text-decoration-skip-ink",
     "text-decoration-skip-ink-all",
-    "tmp-text-decoration-inset",
+    "text-decoration-inset",
     "text-decoration-skip-spaces",
     "background-clip-border-area",
     "border-shape",
@@ -1141,7 +1161,9 @@ window.__featuresMapping = {
     "border-shape",
     "corner-shape",
     "border-radius",
-    "shapes-polygon-round"
+    "shapes-polygon-round",
+    "shape-function",
+    "random-function"
   ],
   "equal-width-text-lines": [
     "text-fit",
