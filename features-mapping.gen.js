@@ -132,6 +132,12 @@ window.__featuresMapping = {
   "animated-select-picker": [
     "customizable-select"
   ],
+  "autocomplete-suggestions": [
+    "popover",
+    "anchor-positioning",
+    "datalist",
+    "scroll-into-view"
+  ],
   "autofill-address-form": [
     "input"
   ],
@@ -184,6 +190,16 @@ window.__featuresMapping = {
   ],
   "ime-safe-enter-submit": [
     "keyboard-events"
+  ],
+  "multi-value-token-field": [
+    "focusgroup",
+    "field-sizing",
+    "tmp-customizable-select-listbox"
+  ],
+  "multiselect-dropdown": [
+    "popover",
+    "anchor-positioning",
+    "tmp-customizable-select-listbox"
   ],
   "rating": [
     "meter",
@@ -646,6 +662,11 @@ window.__featuresMapping = {
     "starting-style",
     "transition-behavior"
   ],
+  "caret-anchored-popups": [
+    "anchor-positioning",
+    "popover",
+    "opaquerange"
+  ],
   "carousel-snap-highlights": [
     "container-scroll-state-queries"
   ],
@@ -715,6 +736,10 @@ window.__featuresMapping = {
   "line-drawing-animation": [
     "tmp-path-length",
     "svg"
+  ],
+  "live-list-filtering": [
+    "highlight",
+    "intl"
   ],
   "motion": [
     "transitions",
